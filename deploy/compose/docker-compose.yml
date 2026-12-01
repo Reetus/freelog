@@ -79,7 +79,7 @@ services:
   # --- GlitchTip: exception grouping + alerts. The relay forwards errors to it per project (ForwardDsn). ---
   glitchtip-postgres:
     profiles: [glitchtip]
-    image: postgres:18
+    image: postgres:19
     # GlitchTip's partitioned tables need more locks than the Postgres default.
     command: -c max_locks_per_transaction=512
     environment:
